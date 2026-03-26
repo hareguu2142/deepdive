@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>팀별 구글 드라이브 주소록</title>
+    <style>
+        body {
+            font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        /* 검색창 스타일 */
+        .search-box {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            margin-bottom: 30px;
+            transition: border-color 0.3s;
+        }
+        .search-box:focus {
+            outline: none;
+            border-color: #4CAF50;
+        }
+        /* 리스트 스타일 */
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 10px;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.2s;
+        }
+        li:hover {
+            background-color: #f9f9f9;
+        }
+        .team-name {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .drive-link {
+            text-decoration: none;
+            background-color: #4285F4;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+        .drive-link:hover {
+            background-color: #3367D6;
+        }
+        /* 검색 결과가 없을 때 */
+        .no-result {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📁 팀별 구글 드라이브 폴더</h1>
+    
+    <!-- 검색창 -->
+    <input type="text" id="searchInput" class="search-box" placeholder="팀 이름을 검색하세요...">
+
+    <!-- 팀 리스트 -->
+    <ul id="teamList">
+        <li><span class="team-name">현재는 백지</span> <a href="https://drive.google.com/drive/folders/1UlypuDzCRt6St-AMGqLqoSiSWLc_v5IN" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">함무라비즈</span> <a href="https://drive.google.com/drive/folders/1G4S6UUCMNVXYYaGkAu0maa-utDWxOa3L" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">장인의 실험실</span> <a href="https://drive.google.com/drive/folders/1KwTyWhewRPeYJ8FS6VkCXtB4Y3fRUJa8" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">엥</span> <a href="https://drive.google.com/drive/folders/1K62IViNyrv9YHaD5kDo90hWBpGRqF9p7" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">어라운더</span> <a href="https://drive.google.com/drive/folders/1U-wNE16YVvKW_lESz_4DBQvbTzJDU7_W" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">시원한 수박</span> <a href="https://drive.google.com/drive/folders/1aYe3J0SlYwOx_8oCacy6iSQ6_akMRzSA" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">시각비례연구</span> <a href="https://drive.google.com/drive/folders/1RKUy0VMxd7hMVJJn-wjViwbOm4C5pChe" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">소통연구소</span> <a href="https://drive.google.com/drive/folders/1jwWRCNjSHFNGCmUrUi2kBiIFRbm5nHBh" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">셀럽파이브</span> <a href="https://drive.google.com/drive/folders/1rmevPxmIMIaNhnWHFbURIFZx6MXsrgCG" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">React X</span> <a href="https://drive.google.com/drive/folders/1sYnwtGwggTsHT0nf_1ZVtSM-oZOVH6qv" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">비비</span> <a href="https://drive.google.com/drive/folders/1joAip5JPsM0mA3spVkhaA7xJQcjaoYzi" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">뷝</span> <a href="https://drive.google.com/drive/folders/1SipseGnjz6IwLYe9oIZqJHVugpGrmzWW" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">뱅뱅</span> <a href="https://drive.google.com/drive/folders/1189jg5rtwLylF3J5-xvuUzMh9AKnoUKW" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">김이박</span> <a href="https://drive.google.com/drive/folders/1fv7RhprDqQH_02BJQZCcErd4VFKXOGI5" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">문윤탐</span> <a href="https://drive.google.com/drive/folders/1FSquwz51xRRmtmQ_7lrEcP8SaMFnTXuz" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">모발모발</span> <a href="https://drive.google.com/drive/folders/1ZNO3b8y-QMXdETuhZt30VnmlqdHZ-QdZ" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">노부부</span> <a href="https://drive.google.com/drive/folders/1dm0l2UMvdiL09nDau7schWVFKGAVYvr9" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">김미정</span> <a href="https://drive.google.com/drive/folders/1AZCENMkdZUDn5WbVPaJAzRmMSJ_jda-c" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">글로벌 브릿지</span> <a href="https://drive.google.com/drive/folders/1hp3KsekMiDeSpwtFWb7P3Jj4upHXSV6C" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">YGI</span> <a href="https://drive.google.com/drive/folders/1tsjSCus8QnEdMCFMu605DhsR2jmhPo-I" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">VIBE</span> <a href="https://drive.google.com/drive/folders/1vrj9yflJ_hhbwB-HGoH7OYsGoUh5BfH9" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">signal 4</span> <a href="https://drive.google.com/drive/folders/1vtlnUaztPDpRpYgSvxHzHFl1loZTqVk3" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">schema</span> <a href="https://drive.google.com/drive/folders/1Kaf88DI-mNUH8T0hIy1jAEwijhCgVtls" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">recovery point</span> <a href="https://drive.google.com/drive/folders/1zBgNn9CSqj8z-4roGJ32q5yqMIjdqJX8" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">PPH</span> <a href="https://drive.google.com/drive/folders/1RUfMGQCrLcrnhMf-IUv98MN6UJzjUeBm" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">P.M.A</span> <a href="https://drive.google.com/drive/folders/19RTqRfRZnKiXlaKNMRRKSaqxxJolmsq3" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">Nexus Lab</span> <a href="https://drive.google.com/drive/folders/1CgDzyRGSmpPQg6w4euDfZsSMGS6sEV4s" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">Hbt</span> <a href="https://drive.google.com/drive/folders/1FVYzaxdGmQXYpNYF7Ap51zwk8o7meR3i" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">Future bite</span> <a href="https://drive.google.com/drive/folders/15oG6HMf-dyXKwloTe4SimAoD7D6_Nz_A" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">CARDIA</span> <a href="https://drive.google.com/drive/folders/1AhoVMS3x-dWhKTrh0TulCbTSXz3xDQag" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">2박3일</span> <a href="https://drive.google.com/drive/folders/1Hg2pvZtZPk74uyPf2je0hgR6330XXQn4" target="_blank" class="drive-link">폴더 열기</a></li>
+        <li><span class="team-name">붉은사과</span> <a href="https://drive.google.com/drive/folders/1HMdIxnQ1KXU5bsGU6e80kmjZF7vQfY93" target="_blank" class="drive-link">폴더 열기</a></li>
+    </ul>
+    
+    <div id="noResult" class="no-result">검색된 팀이 없습니다.</div>
+</div>
+
+<script>
+    // 검색 기능 자바스크립트
+    document.getElementById('searchInput').addEventListener('input', function() {
+        let searchValue = this.value.toLowerCase(); // 입력값을 소문자로 변환
+        let listItems = document.querySelectorAll('#teamList li');
+        let visibleCount = 0;
+
+        listItems.forEach(function(item) {
+            let teamName = item.querySelector('.team-name').textContent.toLowerCase();
+            
+            // 검색어가 포함되어 있으면 보여주고, 아니면 숨김
+            if (teamName.includes(searchValue)) {
+                item.style.display = 'flex';
+                visibleCount++;
+            } else {
+                item.style.display = 'none';
+            }
+        });
+
+        // 검색 결과가 없을 경우 메시지 표시
+        let noResultDiv = document.getElementById('noResult');
+        if (visibleCount === 0) {
+            noResultDiv.style.display = 'block';
+        } else {
+            noResultDiv.style.display = 'none';
+        }
+    });
+</script>
+
+</body>
+</html>
